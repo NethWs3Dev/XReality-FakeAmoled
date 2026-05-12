@@ -15,5 +15,5 @@ Changes your device display similar to XReality Engine and AMOLED screen.
 - ⚠️ Change the default colors by setting it to **Natural** on Settings > Display (if you are in custom ROM)
 
 *Created by:*
-- [NethWs3Dev](https://github.com/NethWs3Dev)
-- [My Facebook Account](https://www.facebook.com/NethWs3Dev)
+- [Neth Graves](https://github.com/Nethgraves)
+- [My Facebook Account](https://www.facebook.com/Nethhgraves)
